@@ -1,9 +1,9 @@
 """Release and integrity pins for pesto."""
 
-VERSION = "pesto-v0.10.5"
+VERSION = "pesto-v0.12.2"
 REPOSITORY = "franzopl/pesto"
 SHA256_BY_ASSET = {
-    "pesto-linux-aarch64": "c1276f0be521e73f34c97b413c3b1a6c33d3428e02981cd32c9b6deadf1e6c16",
-    "pesto-linux-x86_64": "a0168ee0437f37601d25ba4b7900f99d0ee9161e8319a532156d76146f83ed83",
-    "pesto-windows-x86_64.exe": "9ef45a651da4b6e328c6096e6a8de2572f76ce47af4bf86c3b16ac8773d4d952",
+    "pesto-linux-aarch64": "b504631cd41ac8d5554f8a71011352f8e02a7ddf0a4d9c35905d214200fab56e",
+    "pesto-linux-x86_64": "eca0d3c994e90f2026fd1fe0b732308b5a301072372f911123f70c2f23aac413",
+    "pesto-windows-x86_64.exe": "2ed86400c3a961eb4288f57c304e01a09f454432680f86627df07ee865a381fe",
 }
